@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Power of an Architectural Line | Archikids STEAM Studio</title>
+
+  <meta name="theme-color" content="#0F172A" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-icon">🏛️</div>
+      <div class="logo-text">
+        <h1>Archikids STEAM Studio</h1>
+        <p>Architecture, Engineering & Language for Young Designers</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#hero" class="active">Story</a>
+      <a href="#vocab">Power Lines</a>
+      <a href="#landmarks">Detectives</a>
+      <a href="#studio">Line Studio</a>
+      <a href="#challenges">Challenges</a>
+      <a href="#handson">Hands-On</a>
+      <a href="#quiz">Quiz & Cert</a>
+    </nav>
+    <div class="audio-controls">
+      <button class="btn-audio" id="toggle-voice"><span id="audio-icon">🔊</span> Voice Guide</button>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div>
+        <span class="hero-badge">Lesson 01 • Architectural Fundamentals</span>
+        <h2>The Power of an Architectural Line ✏️</h2>
+        <p>Every skyscraper, bridge, and stadium starts with a simple pencil stroke! Discover how architects use lines to carry heavy weights, create calm spaces, and make structures strong!</p>
+        <button class="btn-primary" id="btn-intro-audio">
+          <span>🎧 Listen to Lesson Intro</span>
+        </button>
+      </div>
+      <div class="archie-avatar">
+        <svg viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" fill="#FDE047"/>
+          <!-- Hardhat -->
+          <path d="M 25 42 Q 50 15 75 42 Z" fill="#F59E0B"/>
+          <rect x="20" y="40" width="60" height="6" rx="3" fill="#D97706"/>
+          <!-- Dog Face -->
+          <circle cx="38" cy="52" r="5" fill="#1E293B"/>
+          <circle cx="62" cy="52" r="5" fill="#1E293B"/>
+          <ellipse cx="50" cy="62" rx="7" ry="5" fill="#1E293B"/>
+          <path d="M 30 70 Q 50 82 70 70" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+          <!-- Glasses -->
+          <circle cx="38" cy="52" r="10" fill="none" stroke="#3B82F6" stroke-width="2"/>
+          <circle cx="62" cy="52" r="10" fill="none" stroke="#3B82F6" stroke-width="2"/>
+          <line x1="48" y1="52" x2="52" y2="52" stroke="#3B82F6" stroke-width="2"/>
+        </svg>
+        <div class="speech-bubble">
+          "Hi! I'm Archie the Architect Dog! Ready to draw and build?"
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: The 4 Power Lines -->
+    <section id="vocab">
+      <div class="section-title">
+        <div class="step-num">1</div>
+        <div>
+          <h3>Meet the 4 Architectural Lines</h3>
+          <p>Explore how lines act as structural superpowers and build your English vocabulary!</p>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Vertical -->
+        <div class="line-card vertical">
+          <div>
+            <div class="card-header">
+              <h4>Vertical Line ⬆️</h4>
+              <span class="vocab-badge">Noun / Adjective</span>
+            </div>
+            <div class="line-illustration">
+              <svg viewBox="0 0 100 80">
+                <line x1="30" y1="10" x2="30" y2="70" stroke="#3B82F6" stroke-width="6" stroke-linecap="round"/>
+                <line x1="50" y1="10" x2="50" y2="70" stroke="#3B82F6" stroke-width="6" stroke-linecap="round"/>
+                <line x1="70" y1="10" x2="70" y2="70" stroke="#3B82F6" stroke-width="6" stroke-linecap="round"/>
+                <polygon points="30,5 25,12 35,12" fill="#3B82F6"/>
+                <polygon points="50,5 45,12 55,12" fill="#3B82F6"/>
+                <polygon points="70,5 65,12 75,12" fill="#3B82F6"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <p><strong>Architecture Job:</strong> Acts like columns and walls to reach high into the sky and resist gravity.</p>
+              <p><strong>Feeling:</strong> Strong, Tall, Powerful, Proud.</p>
+              <div class="english-spotlight">
+                💬 <em>"Vertical lines go straight UP and DOWN."</em>
+              </div>
+            </div>
+          </div>
+          <div class="card-action">
+            <button class="btn-speak" data-say="Vertical line. Vertical lines go straight up and down, like columns in a temple!">
+              🔊 Pronounce
+            </button>
+          </div>
+        </div>
+
+        <!-- Horizontal -->
+        <div class="line-card horizontal">
+          <div>
+            <div class="card-header">
+              <h4>Horizontal Line ➡️</h4>
+              <span class="vocab-badge">Noun / Adjective</span>
+            </div>
+            <div class="line-illustration">
+              <svg viewBox="0 0 100 80">
+                <line x1="10" y1="30" x2="90" y2="30" stroke="#10B981" stroke-width="6" stroke-linecap="round"/>
+                <line x1="10" y1="50" x2="90" y2="50" stroke="#10B981" stroke-width="6" stroke-linecap="round"/>
+                <polygon points="95,30 88,25 88,35" fill="#10B981"/>
+                <polygon points="95,50 88,45 88,55" fill="#10B981"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <p><strong>Architecture Job:</strong> Acts like floor beams, roofs, and bridges to span wide spaces.</p>
+              <p><strong>Feeling:</strong> Calm, Peaceful, Resting, Stable.</p>
+              <div class="english-spotlight">
+                💬 <em>"Horizontal lines go SIDE to SIDE."</em>
+              </div>
+            </div>
+          </div>
+          <div class="card-action">
+            <button class="btn-speak" data-say="Horizontal line. Horizontal lines go side to side, like floor beams and horizons!">
+              🔊 Pronounce
+            </button>
+          </div>
+        </div>
+
+        <!-- Diagonal -->
+        <div class="line-card diagonal">
+          <div>
+            <div class="card-header">
+              <h4>Diagonal Line ↗️</h4>
+              <span class="vocab-badge">Noun / Adjective</span>
+            </div>
+            <div class="line-illustration">
+              <svg viewBox="0 0 100 80">
+                <line x1="15" y1="65" x2="85" y2="15" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+                <line x1="15" y1="15" x2="85" y2="65" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <p><strong>Architecture Job:</strong> Forms rigid triangles (trusses) to stop buildings from swaying in earthquakes!</p>
+              <p><strong>Feeling:</strong> Dynamic, Energetic, Action, Super-Strong!</p>
+              <div class="english-spotlight">
+                💬 <em>"Diagonal lines are SLANTED or TIPPED."</em>
+              </div>
+            </div>
+          </div>
+          <div class="card-action">
+            <button class="btn-speak" data-say="Diagonal line. Diagonal lines are slanted and form ultra-strong triangles called trusses!">
+              🔊 Pronounce
+            </button>
+          </div>
+        </div>
+
+        <!-- Curved -->
+        <div class="line-card curved">
+          <div>
+            <div class="card-header">
+              <h4>Curved Line 🔄</h4>
+              <span class="vocab-badge">Noun / Adjective</span>
+            </div>
+            <div class="line-illustration">
+              <svg viewBox="0 0 100 80">
+                <path d="M 10 60 Q 50 10 90 60" fill="none" stroke="#EC4899" stroke-width="6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <p><strong>Architecture Job:</strong> Forms arches and domes to spread weight smoothly to the ground.</p>
+              <p><strong>Feeling:</strong> Soft, Organic, Gentle, Flowing.</p>
+              <div class="english-spotlight">
+                💬 <em>"Curved lines BEND and FLOW smoothly."</em>
+              </div>
+            </div>
+          </div>
+          <div class="card-action">
+            <button class="btn-speak" data-say="Curved line. Curved lines bend smoothly to create arches and domes!">
+              🔊 Pronounce
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Architectural Line Detectives -->
+    <section id="landmarks" class="landmarks-section">
+      <div class="section-title">
+        <div class="step-num">2</div>
+        <div>
+          <h3>Architectural Line Detectives 🔍</h3>
+          <p>Click landmark tabs and toggle "Architectural Lines" to see how master architects used lines!</p>
+        </div>
+      </div>
+
+      <div class="landmark-tabs">
+        <button class="tab-btn active" data-idx="0">Eiffel Tower (France)</button>
+        <button class="tab-btn" data-idx="1">Fallingwater (USA)</button>
+        <button class="tab-btn" data-idx="2">Sydney Opera House (Australia)</button>
+        <button class="tab-btn" data-idx="3">Pyramids of Giza (Egypt)</button>
+      </div>
+
+      <div class="landmark-display">
+        <div class="landmark-visual">
+          <div class="landmark-svg-container" id="landmark-svg-box"></div>
+          <div class="overlay-toggle">
+            <button class="btn-toggle-line" id="toggle-overlay">✨ Toggle Architectural Lines</button>
+          </div>
+        </div>
+
+        <div class="landmark-info">
+          <h4 id="landmark-title">Eiffel Tower</h4>
+          <div class="landmark-location" id="landmark-loc">Paris, France • Designed by Gustave Eiffel</div>
+          <p class="landmark-desc" id="landmark-desc">The Eiffel Tower reaches 330 meters tall! It uses vertical lines for height and hundreds of diagonal truss lines to fight strong winds!</p>
+
+          <div class="sentence-frame">
+            <p><strong>English Practice:</strong></p>
+            <p id="landmark-sentence">"The architect used <strong>diagonal lines</strong> to create strong triangles against the wind."</p>
+          </div>
+
+          <button class="btn-speak" id="read-landmark">
+            🔊 Read Landmark Story
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Digital Line Studio Canvas -->
+    <section id="studio" class="studio-container">
+      <div class="section-title">
+        <div class="step-num">3</div>
+        <div>
+          <h3>Digital Architectural Line Studio 📐</h3>
+          <p>Draw lines on the blueprint canvas, test gravity loads, and build your own structure!</p>
+        </div>
+      </div>
+
+      <div class="studio-layout">
+        <!-- Toolbar -->
+        <div class="toolbar">
+          <div class="tool-group">
+            <h5>Line Type Tool</h5>
+            <div class="tool-options">
+              <button class="btn-tool active" data-tool="vertical">⬆️ Vertical</button>
+              <button class="btn-tool" data-tool="horizontal">➡️ Horizontal</button>
+              <button class="btn-tool" data-tool="diagonal">↗️ Diagonal</button>
+              <button class="btn-tool" data-tool="curved">🔄 Arch/Curve</button>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <h5>Blueprint Color</h5>
+            <div class="color-picker">
+              <div class="color-dot active" data-color="#38BDF8" style="background:#38BDF8;"></div>
+              <div class="color-dot" data-color="#F59E0B" style="background:#F59E0B;"></div>
+              <div class="color-dot" data-color="#10B981" style="background:#10B981;"></div>
+              <div class="color-dot" data-color="#EC4899" style="background:#EC4899;"></div>
+              <div class="color-dot" data-color="#FFFFFF" style="background:#FFFFFF;border:1px solid #CBD5E1;"></div>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <h5>Grid & Snap</h5>
+            <button class="btn-secondary" id="btn-toggle-grid">🌐 Toggle Grid Lines</button>
+          </div>
+
+          <div class="tool-group">
+            <h5>Structural Test</h5>
+            <button class="btn-accent" id="btn-run-test">⚙️ Test Gravity & Load!</button>
+          </div>
+
+          <div class="tool-group">
+            <h5>Projects</h5>
+            <input id="project-name" class="select-box" placeholder="Project name..." />
+            <div style="display:flex;gap:8px;margin-top:8px;">
+              <button class="btn-primary" id="save-project">💾 Save</button>
+              <button class="btn-secondary" id="export-project">⬇️ Export</button>
+            </div>
+            <select id="project-list" class="select-box" style="margin-top:8px;"></select>
+            <div style="display:flex;gap:8px;margin-top:8px;">
+              <button class="btn-secondary" id="load-project">📂 Load</button>
+              <button class="btn-secondary" id="delete-project">🗑️ Delete</button>
+            </div>
+            <input type="file" id="import-file" accept="application/json" style="margin-top:8px;" />
+          </div>
+
+        </div>
+
+        <!-- Canvas -->
+        <div class="canvas-wrapper">
+          <div class="canvas-status" id="canvas-status">Mode: Draw Lines • Grid: ON</div>
+          <canvas id="blueprintCanvas" width="700" height="420"></canvas>
+          <div class="action-bar">
+            <button class="btn-secondary" id="clear-canvas">🧹 Clear Canvas</button>
+            <button class="btn-secondary" id="undo-line">↩️ Undo Line</button>
+            <button class="btn-primary" id="download-png">📸 Export Blueprint PNG</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Design Thinking Challenge -->
+    <section id="challenges" class="challenges-container">
+      <div class="section-title">
+        <div class="step-num">4</div>
+        <div>
+          <h3>Design Thinking Challenge: Mystery Clients 🤝</h3>
+          <p>Read the client's problem, analyze the force, and pick the best line solution!</p>
+        </div>
+      </div>
+
+      <!-- Challenges repeated (same markup) -->
+      <div class="challenge-card">
+        <div class="client-icon">🌊</div>
+        <div class="client-req">
+          <h5>Client 1: Captain Noah's Windmill Island</h5>
+          <p>"Strong horizontal ocean winds keep pushing over my tower! Which lines will stabilize my structure best?"</p>
+        </div>
+        <div class="challenge-select">
+          <select class="select-box" id="c1-select">
+            <option value="">-- Select Solution --</option>
+            <option value="wrong">Only horizontal lines</option>
+            <option value="correct">Diagonal truss lines (Triangles)</option>
+            <option value="wrong">Curved lines with no support</option>
+          </select>
+          <div class="feedback-msg" id="c1-fb"></div>
+        </div>
+      </div>
+
+      <div class="challenge-card">
+        <div class="client-icon">🌳</div>
+        <div class="client-req">
+          <h5>Client 2: Maya's Treetop Lodge</h5>
+          <p>"I need a wide flat floor spanning between two big oak trees. What primary lines are needed for floor beams?"</p>
+        </div>
+        <div class="challenge-select">
+          <select class="select-box" id="c2-select">
+            <option value="">-- Select Solution --</option>
+            <option value="correct">Strong horizontal beams supported by vertical posts</option>
+            <option value="wrong">Only vertical lines hanging in the air</option>
+            <option value="wrong">Zig-zag lines only</option>
+          </select>
+          <div class="feedback-msg" id="c2-fb"></div>
+        </div>
+      </div>
+
+      <div class="challenge-card">
+        <div class="client-icon">🏟️</div>
+        <div class="client-req">
+          <h5>Client 3: Mayor Alex's Grand Arena</h5>
+          <p>"We want a huge open arena roof with NO center columns blocking the view! What line shape distributes roof weight outwards?"</p>
+        </div>
+        <div class="challenge-select">
+          <select class="select-box" id="c3-select">
+            <option value="">-- Select Solution --</option>
+            <option value="wrong">Flat horizontal beams with no middle support</option>
+            <option value="correct">Curved Arch lines to channel weight down sideways</option>
+            <option value="wrong">Straight vertical lines everywhere</option>
+          </select>
+          <div class="feedback-msg" id="c3-fb"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Hands-On STEAM Activity Guide -->
+    <section id="handson" class="handson-container">
+      <h3>🛠️ Offline STEAM Challenge: The Spaghetti & Triangle Tower</h3>
+      <p>Put screen time into physical real-world engineering! Try this hands-on line experiment at home or in the classroom.</p>
+
+      <div class="handson-grid">
+        <div class="materials-card">
+          <h5>📦 Required Materials</h5>
+          <ul class="materials-list">
+            <li><input type="checkbox"> 20 sticks of uncooked Spaghetti (or plastic drinking straws)</li>
+            <li><input type="checkbox"> Mini Marshmallows (or Playdough / Tape)</li>
+            <li><input type="checkbox"> Ruler & Pencil</li>
+            <li><input type="checkbox"> A small toy or book to test weight!</li>
+          </ul>
+        </div>
+
+        <div class="steps-card">
+          <h5>🔬 Step-by-Step Experiment</h5>
+          <ol class="steps-list">
+            <li><strong>Step 1 (The Square Test):</strong> Connect 4 spaghetti sticks into a square with marshmallows. Gently press sideways on top. <em>Notice how easily it wobbles!</em></li>
+            <li><strong>Step 2 (The Power Line):</strong> Add 1 diagonal spaghetti stick across the middle of your square to make 2 triangles. Press again. <em>It locked into place!</em></li>
+            <li><strong>Step 3 (Build High):</strong> Combine vertical columns and diagonal braces to build a 20cm tower that supports a heavy weight!</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Quiz & Junior Architect Certificate -->
+    <section id="quiz" class="quiz-container">
+      <div class="section-title">
+        <div class="step-num">5</div>
+        <div>
+          <h3>Junior Architect Knowledge Check 🏆</h3>
+          <p>Answer all 3 questions correctly to earn your Official Certificate!</p>
+        </div>
+      </div>
+
+      <div class="quiz-q">
+        <h5>1. Why do engineers use DIAGONAL lines in bridge trusses?</h5>
+        <div class="quiz-options">
+          <button class="option-btn" data-q="1" data-correct="false">They make the bridge look like a rainbow.</button>
+          <button class="option-btn" data-q="1" data-correct="true">They form rigid triangles that do not wobble under stress.</button>
+          <button class="option-btn" data-q="1" data-correct="false">They use less paint than straight lines.</button>
+        </div>
+      </div>
+
+      <div class="quiz-q">
+        <h5>2. Which feeling do HORIZONTAL lines give to a building?</h5>
+        <div class="quiz-options">
+          <button class="option-btn" data-q="2" data-correct="false">Scary and exciting</button>
+          <button class="option-btn" data-q="2" data-correct="true">Calm, peaceful, and grounded</button>
+          <button class="option-btn" data-q="2" data-correct="false">Loud and fast</button>
+        </div>
+      </div>
+
+      <div class="quiz-q">
+        <h5>3. What shape do CURVED architectural lines form to hold up heavy roofs like domes?</h5>
+        <div class="quiz-options">
+          <button class="option-btn" data-q="3" data-correct="true">Smooth Arches that push weight outward and down</button>
+          <button class="option-btn" data-q="3" data-correct="false">Sharp squares with corners</button>
+          <button class="option-btn" data-q="3" data-correct="false">Zig-zag lightning bolts</button>
+        </div>
+      </div>
+
+      <div class="certificate-card" id="cert-card">
+        <svg class="cert-badge" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" fill="#F59E0B"/>
+          <circle cx="50" cy="50" r="38" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+          <text x="50" y="58" font-size="32" text-anchor="middle">🏛️</text>
+        </svg>
+        <h4>CERTIFICATE OF ACCOMPLISHMENT</h4>
+        <p>This certifies that</p>
+        <input type="text" class="cert-name-input" id="student-name" value="Alex the Architect" placeholder="Enter Your Name Here">
+        <p>has mastered <strong>The Power of an Architectural Line</strong><br>and is officially recognized as a</p>
+        <h3 style="color:#1E3A8A; font-size:1.5rem; margin-bottom:1rem;">JUNIOR STEAM ARCHITECT</h3>
+        <button class="btn-accent" id="print-cert">🖨️ Print / Save Certificate</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>Archikids STEAM Studio • Designed for Exploration & Hands-On Learning • Ages 7-12</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
